@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOLE — Sneaker Store</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- STICKER BACKGROUND -->
+<div id="sticker-bg"></div>
+
+<div class="site-wrap">
+  <header>
+    <div class="logo">SO<span>L</span>E</div>
+    <nav>
+      <ul>
+        <li><a href="#" data-uk="Каталог" data-en="Catalog">Каталог</a></li>
+        <li><a href="#" data-uk="Бренди" data-en="Brands">Бренди</a></li>
+        <li><a href="#" data-uk="Новинки" data-en="New">Новинки</a></li>
+        <li><a href="#" data-uk="Про нас" data-en="About">Про нас</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <button id="lang-switcher" class="switcher-btn" title="English / Українська">EN</button>
+      <div class="theme-switcher">
+        <button id="theme-toggle" class="theme-toggle" title="Toggle theme">
+          <span class="theme-icon">☀️</span>
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+      <button id="cart-btn" class="cart-btn">
+        <span class="cart-icon"><img src="card.png" alt=""></span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- КОШИК -->
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2 data-uk="Кошик" data-en="Cart">Кошик</h2>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items">
+      <p class="cart-empty" data-uk="Кошик пуст" data-en="Cart is empty">Кошик пуст</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span data-uk="Загальна сума:" data-en="Total:">Загальна сума:</span>
+        <span id="cart-sum" class="cart-sum">0 ₴</span>
+      </div>
+      <button class="cart-checkout-btn" data-uk="Оформити замовлення" data-en="Checkout">Оформити замовлення</button>
+    </div>
+  </div>
+  <div id="cart-overlay" class="cart-overlay"></div>
+
+  <section class="hero">
+    <div class="hero-tag" data-uk="Нова колекція 2026" data-en="New Collection 2026">Нова колекція 2026</div>
+    <h1><span data-uk="КРОКИ" data-en="STEPS">КРОКИ</span><br> <span data-uk="ЩО" data-en="THAT">ЩО</span> <em data-uk="ГОВОРЯТЬ" data-en="SPEAK">ГОВОРЯТЬ</em></h1>
+  </section>
+
+  <div class="section-label" data-uk="Популярне" data-en="Popular">Популярне</div>
+
+  <div class="product-grid">
+
+    <div class="card" data-product='{"id":1,"brand":"Nike","name":"Air Max 270 React","price":"4 299 ₴","gender":"Унісекс","year":2023,"sizes":[36,37,38,39,40,41,42,43,44,45],"colors":["#111","#ff3c00","#fff"],"colorImages":{"#111":"orange.png","#ff3c00":"lava.png","#fff":"white.png"},"images":["orange.png","lava.png","white.png"]}'>
+      <div class="badge-new">New</div>
+      <div class="card-img" style="background: linear-gradient(135deg,#111,#FF8C00);">
+        <img src="orange.png" alt="Nike Air Max">
+      </div>
+      <div class="card-body">
+        <div class="card-brand">Nike</div>
+        <div class="card-name">Air Max 270 React</div>
+        <div class="color-dots">
+          <div class="dot" style="background:var(--black)"></div>
+          <div class="dot" style="background:#ff3c00"></div>
+          <div class="dot" style="background:var(--white); border-color:#ccc"></div>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">4 299 ₴</div>
+          <button class="card-btn">Додати до кошика</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-product='{"id":2,"brand":"Adidas","name":"Ultraboost 22 Running","price":"5 800 ₴","gender":"Унісекс","year":2024,"sizes":[36,37,38,39,40,41,42,43,44,45],"colors":["#1a237e","#fff"],"colorImages":{"#1a237e":"ad_blue.png","#fff":"ad_white.png"},"images":["ad_blue.png","ad_white.png"]}'>
+      <div class="card-img" style="background: linear-gradient(135deg,#eef2ff,#dde6ff);">
+        <img src="ad_blue.png" alt="Adidas">
+      </div>
+      <div class="card-body">
+        <div class="card-brand">Adidas</div>
+        <div class="card-name">Ultraboost 22 Running</div>
+        <div class="color-dots">
+          <div class="dot" style="background:#1a237e"></div>
+          <div class="dot" style="background:var(--white); border-color:#ccc"></div>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">5 800 ₴</div>
+          <button class="card-btn">Додати до кошика</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-product='{"id":3,"brand":"Converse","name":"Chuck Taylor All Star Hi","price":"2 199 ₴","gender":"Чоловіча","year":2022,"sizes":[36,37,38,39,40,41,42,43,44,45],"colors":["#111","#b71c1c","#fff"],"colorImages":{"#111":"con_black.png","#b71c1c":"con_red.png","#fff":"con_white.png"},"images":["con_black.png","con_red.png","con_white.png"]}'>
+      <div class="badge-new">Sale</div>
+      <div class="card-img" style="background: linear-gradient(135deg,#111,#fff);">
+        <img src="con_black.png" alt="Converse">
+      </div>
+      <div class="card-body">
+        <div class="card-brand">Converse</div>
+        <div class="card-name">Chuck Taylor All Star Hi</div>
+        <div class="color-dots">
+          <div class="dot" style="background:var(--black)"></div>
+          <div class="dot" style="background:#b71c1c"></div>
+          <div class="dot" style="background:var(--white); border-color:#ccc"></div>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">2 199 ₴</div>
+          <button class="card-btn">Додати до кошика</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-product='{"id":4,"brand":"New Balance","name":"574 Classic Evergreen","price":"3 650 ₴","gender":"Жіноча","year":2023,"sizes":[36,37,38,39,40,41,42],"colors":["#b71c1c","#1b5e20","#111"],"colorImages":{"#b71c1c":"red.png","#1b5e20":"green.png","#111":"black.png"},"images":["red.png","green.png","black.png"]}'>
+      <div class="card-img" style="background: linear-gradient(135deg,#e8f5e9,	#CD5C5C);">
+        <img  src="red.png" alt="New Balance">
+      </div>
+      <div class="card-body">
+        <div class="card-brand">New Balance</div>
+        <div class="card-name">574 Classic</div>
+        <div class="color-dots">
+          <div class="dot" style="background:#b71c1c"></div>
+          <div class="dot" style="background:#1b5e20"></div>
+          <div class="dot" style="background:#111"></div>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">3 650 ₴</div>
+          <button class="card-btn">Додати до кошика</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-product='{"id":5,"brand":"Puma","name":"RS-X³ Millenium","price":"3 100 ₴","gender":"Унісекс","year":2024,"sizes":[36,37,38,39,40,41,42,43,44],"colors":["#111","#fff"],"colorImages":{"#111":"puma_black.png","#fff":"puma_white.png"},"images":["puma_black.png","puma_white.png"]}'>
+      <div class="badge-new">New</div>
+      <div class="card-img" style="background: linear-gradient(135deg,#fce4ec,#f8bbd0);">
+        <img src="puma_black.png" alt="Puma">
+      </div>
+      <div class="card-body">
+        <div class="card-brand">Puma</div>
+        <div class="card-name">RS-X³ Millenium</div>
+        <div class="color-dots">
+          <div class="dot" style="background:var(--black)"></div>
+          <div class="dot" style="background:var(--white); border-color:#ccc"></div>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">3 100 ₴</div>
+          <button class="card-btn">Додати до кошика</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-product='{"id":6,"brand":"Reebok","name":"Classic Leather Legacy","price":"2 800 ₴","gender":"Чоловіча","year":2023,"sizes":[36,37,38,39,40,41,42,43,44,45],"colors":["#C0C0C0","#e6dfd3","#81D4FA"],"colorImages":{"#C0C0C0":"reebok_grey.png","#e6dfd3":"reebok_gold.png","#81D4FA":"reebok_blue.png"},"images":["reebok_grey.png","reebok_gold.png","reebok_blue.png"]}'>
+      <div class="card-img" style="background: linear-gradient(135deg,#f3e5f5,#c0c0c0);">
+        <img src="reebok_grey.png" alt="Reebok">
+      </div>
+      <div class="card-body">
+        <div class="card-brand">Reebok</div>
+        <div class="card-name">Classic Leather Legacy</div>
+        <div class="color-dots">
+          <div class="dot" style="background:#C0C0C0"></div>
+          <div class="dot" style="background:#e6dfd3"></div>
+          <div class="dot" style="background:#81D4FA"></div>
+        </div>
+        <div class="card-footer">
+          <div class="card-price">2 800 ₴</div>
+          <button class="card-btn">Додати до кошика</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- PRODUCT MODAL -->
+<dialog id="product-modal" class="product-modal">
+  <div class="modal-content">
+    <!-- Закрити кнопка -->
+    <button class="modal-close" aria-label="Close">&times;</button>
+    
+    <!-- Ліва частина: Слайдер зображень -->
+    <div class="modal-left">
+      <div class="slider-container">
+        <img id="modal-image" src="" alt="Product" class="modal-image">
+      </div>
+      <div class="slider-nav">
+        <button class="slider-btn prev" id="prev-slide">&larr;</button>
+        <span id="slide-counter" class="slide-counter">1/2</span>
+        <button class="slider-btn next" id="next-slide">&rarr;</button>
+      </div>
+    </div>
+
+    <!-- Права частина: Інформація про товар -->
+    <div class="modal-right">
+      <div class="modal-header">
+        <span id="modal-brand" class="modal-brand">Brand</span>
+        <h2 id="modal-name" class="modal-name">Product Name</h2>
+        <span id="modal-price" class="modal-price">Price</span>
+      </div>
+
+      <!-- Вибір кольору -->
+      <div class="color-selector">
+        <h3>Вибір кольору:</h3>
+        <div id="color-options" class="color-options">
+          <!-- Генеруватиме JavaScript -->
+        </div>
+        <div id="color-preview" class="color-preview"></div>
+      </div>
+
+      <!-- Інформація про товар -->
+      <div class="product-info">
+        <div class="info-row">
+          <span class="info-label">Категорія:</span>
+          <span id="modal-gender" class="info-value">—</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Рік випуску:</span>
+          <span id="modal-year" class="info-value">—</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Доступні розміри:</span>
+          <span id="modal-sizes" class="info-value">—</span>
+        </div>
+      </div>
+
+      <!-- Кнопка покупки -->
+      <button class="modal-buy-btn">Додати в кошик</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
